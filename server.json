@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.rocnubie/hiaitutor-mcp",
+  "title": "Hi AI Tutor MCP",
+  "description": "Read-only product knowledge for interactive lessons from PDFs, notes, or a topic",
+  "version": "0.1.0",
+  "websiteUrl": "https://hiaitutor.com",
+  "repository": {
+    "url": "https://github.com/rocnubie/hiaitutor-mcp",
+    "source": "github"
+  }
+}

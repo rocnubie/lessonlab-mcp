@@ -1,0 +1,26 @@
+{
+  "name": "msa-hiaitutor-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only MCP server for canonical Hi AI Tutor product knowledge.",
+  "homepage": "https://hiaitutor.com",
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "claude",
+    "cursor",
+    "windsurf",
+    "hiaitutor",
+    "ai-tutor",
+    "education",
+    "pricing"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/index.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
